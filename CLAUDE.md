@@ -10,7 +10,7 @@ Ship rule: branch → PR → mint (gitleaks) → merge. No CI. Main is judged ev
 
 ## Sprints (repo development only)
 
-This never applies to a student or the teaching flow. A development sprint follows the short flow in `~/.claude/commands/run-sprint.md`: plan, build, test, one fresh review, ship, see it live. It uses no `/run` phase, so the section below does not apply to a sprint or its helpers. Every other rule in this file does.
+This never applies to a student or the teaching flow. A development sprint started with `/run-sprint` follows the short flow in `~/.claude/commands/run-sprint.md`: plan, build, test, one fresh review, ship, see it live. It uses no `/run` phase, so the section below does not apply to a sprint or its helpers. The other rules in this developers-only block do.
 
 ## /run Pipeline (MANDATORY for repo development outside a sprint — overrides other workflow sections)
 
