@@ -8,9 +8,13 @@
 
 Ship rule: branch → PR → mint (gitleaks) → merge. No CI. Main is judged every 10 min; deploys and fleet pulls follow green-main only.
 
-## /run Pipeline (MANDATORY for repo development — overrides other workflow sections)
+## Sprints (repo development only)
 
-**When you are developing/modifying THIS repo, all work flows through `/run`.** Classify → research → discuss → plan → build → review → verify → ship. No "just coding it" without /run routing first. State in `.run/STATE.md`, roadmap in `.run/ROADMAP.md`, phases in `.run/phases/`.
+This never applies to a student or the teaching flow. A development sprint started with `/run-sprint` follows the short flow in `~/.claude/commands/run-sprint.md`: plan, build, test, one fresh review, ship, see it live. It uses no `/run` phase, so the section below does not apply to a sprint or its helpers. The other rules in this developers-only block do, and so does every code rule further down (the privacy consent check included).
+
+## /run Pipeline (MANDATORY for repo development outside a sprint — overrides other workflow sections)
+
+**When you are developing/modifying THIS repo, all work outside a sprint flows through `/run`.** Classify → research → discuss → plan → build → review → verify → ship. No "just coding it" without /run routing first. State in `.run/STATE.md`, roadmap in `.run/ROADMAP.md`, phases in `.run/phases/`.
 
 **This block governs DEVELOPMENT only.** It does NOT apply to the student teaching flow described below. A student typing "start lesson" is using the product — that is teaching, not a /run task. Active milestone: **claude-code-for-business** (see `docs/blueprint/PLAN.md`).
 <!-- ───────────────────────────────────────────────────────────────────── -->
